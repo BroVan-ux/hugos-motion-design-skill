@@ -1,13 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 (2026-12-01)
 
-- Added bilingual installation instructions for Cursor, Claude, GitHub Copilot, and Codex, plus a ZIP that Claude can import.
+First public version.
 
-- Clarified the skill’s origins in years of product design work and real interface motion design cases.
-
-## Initial release
-
-- Added a workflow for choosing in-place changes or page transitions based on the user's task.
-- Included four Bézier presets and starting durations for feedback, ordinary transitions, and larger motion.
-- Documented how to tune opacity separately, coordinate related elements, and compare settings in a preview panel.
+- Choose between in-place layout changes and page transitions based on the user's task.
+- Use starting durations for immediate feedback, routine transitions, and larger movements.
+- Choose from four Bézier presets for everyday interactions and expressive moments.
+- Tune opacity separately, coordinate related elements, and compare settings in an animation preview.
+- Install with the bilingual guide for Cursor, Claude Code, Claude chat and Cowork, GitHub Copilot, and Codex. The skill ZIP can be uploaded directly to Claude.

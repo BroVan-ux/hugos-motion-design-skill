@@ -40,6 +40,10 @@ For other Agent Skills hosts, use the same folder and follow the host’s instal
 
 > 用 Hugo’s Motion Design Skill 给这段面板展开动效比较 A1 和 A2。时长固定为 250 毫秒，保持位移距离和透明度设置一致。
 
+## Version history · 版本记录
+
+[Changelog / 版本记录](CHANGELOG.md)
+
 ## License
 
 [MIT](LICENSE)
