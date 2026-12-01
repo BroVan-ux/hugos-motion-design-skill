@@ -43,6 +43,12 @@ Keep the preset names and control points when exposing them in a tool. Pass the 
 
 - Give elements that must move together the same start time, end time, and eased progress. In a shared-media transition, the media movement and a ripple anchored to its edge should follow the same progress.
 - Compare curves with the same duration, start and end values, and effect settings. Check that the animation reaches the intended endpoint and that motion stays coordinated in the affected direction. If the change applies to both entry and return, check both.
+## Rubber-band bounce at list edges
+
+Give scrollable lists a rubber-band effect at both ends. When the user scrolls past an edge, let the content follow slightly with increasing resistance. Bring it smoothly back to the edge when the gesture ends. Preserve ordinary scrolling and momentum within the list. Content that fits without scrolling needs no bounce.
+
+Prefer the platform or browser's native bounce. Where it is unavailable, add the effect only at the edges of the list and preserve its existing scroll behavior. Skip custom bounce when reduced motion is enabled.
+
 ## Tune opacity independently
 
 Opacity can have its own start, end, and easing within the same transition. Keep position, scale, and total duration fixed when comparing fade timing.
