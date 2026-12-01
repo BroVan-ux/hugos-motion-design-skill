@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Clarified the skill’s origins in years of product design work and real interface motion design cases.
+
 ## Initial release
 
 - Added a workflow for choosing in-place changes or page transitions based on the user's task.

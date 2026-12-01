@@ -1,6 +1,6 @@
 # Hugo’s Motion Design Skill
 
-An agent skill for designing interface motion around what the user needs to see. It covers in-place changes, page transitions, expressive moments, starting durations, four Bézier presets, and independent opacity timing.
+This skill distills lessons from Hugo’s years as a product designer and from designing interface motion for real products. It covers in-place changes, page transitions, expressive moments, starting durations, four Bézier presets, and independent opacity timing.
 
 ## Use in Codex
 
@@ -10,7 +10,7 @@ Copy the `hugos-motion-design` folder into your Codex skills directory so that i
 
 ## 中文
 
-这个 Skill 从作品集转场的实践中整理而来。它按用户此刻需要感知的变化选择动效，覆盖同页布局变化、页面转场、庆祝时刻、时长起点、四条预设曲线，以及单独调整透明度的方法。
+这份 Skill 总结自 Hugo 多年的产品设计工作经验，以及实际产品项目中的界面动效设计案例。它按用户此刻需要感知的变化选择动效，覆盖同页布局变化、页面转场、庆祝时刻、时长起点、四条预设曲线，以及单独调整透明度的方法。
 
 把整个 `hugos-motion-design` 文件夹放进 Codex 的 skills 目录，然后在任务里提到 `$hugos-motion-design`。曲线参数和选用方法见 [SKILL.md](hugos-motion-design/SKILL.md)。
 
