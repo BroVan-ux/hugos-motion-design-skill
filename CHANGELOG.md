@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added bilingual installation instructions for Cursor, Claude, GitHub Copilot, and Codex, plus a ZIP that Claude can import.
+
 - Clarified the skill’s origins in years of product design work and real interface motion design cases.
 
 ## Initial release
