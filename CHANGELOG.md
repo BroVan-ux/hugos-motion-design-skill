@@ -1,9 +1,16 @@
 # Changelog
 
-## Unreleased
+For every update, record the concrete change to the skill, installation package, or documentation under **Unreleased** before pushing. When publishing a version, move those entries under the version number and date. Keep earlier entries as the release history.
 
-- Added guidance for native-first rubber-band bounce at scrollable list edges.
-- Added a reference chart comparing the four Bézier easing presets.
+每次推送前，把 Skill、安装包或文档的实际变化补到 **Unreleased**。发布新版本时，把这些条目归入对应的版本号和日期，并保留历史记录。
+
+## Unreleased · 待发布
+
+- **List edge bounce.** The skill now calls for a rubber-band effect when scrolling past either end of a scrollable list. Use the native effect when available, preserve normal scrolling and momentum, and skip custom bounce when reduced motion is on. [Skill guidance](hugos-motion-design/SKILL.md#rubber-band-bounce-at-list-edges)
+- **Easing curve chart.** The README now shows A1, A2, B1, and B2 on a common scale, with each preset’s exact Bézier parameters. B1’s roughly 103% peak makes its overshoot visible. [Chart](assets/hugos-motion-curves.png)
+
+- **列表边界回弹。** 列表滚到首尾后继续往外拉时加入橡皮筋回弹。优先使用原生效果，保留正常滚动和惯性。开启「减少动态效果」时跳过自定义回弹。
+- **四条曲线对照图。** README 新增 A1、A2、B1、B2 的同尺度曲线图和实际参数，并标出 B1 约 103% 的峰值，方便看清回弹幅度。
 
 ## 1.0.0 (2026-12-01)
 
