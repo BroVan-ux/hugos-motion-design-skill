@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Added guidance for native-first rubber-band bounce at scrollable list edges.
+- Added a reference chart comparing the four Bézier easing presets.
 
 ## 1.0.0 (2026-12-01)
 

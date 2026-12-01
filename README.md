@@ -2,6 +2,11 @@
 
 This skill distills lessons from Hugo’s years as a product designer and from designing interface motion for real products. It covers in-place changes, page transitions, expressive moments, starting durations, four Bézier presets, and independent opacity timing.
 
+
+## Easing curves · 运动曲线
+
+![Four Bézier presets plotted on the same scale. B1 overshoots to about 103 percent. 四条曲线使用相同坐标，B1 峰值约为 103%。](assets/hugos-motion-curves.png)
+
 ## Install
 
 [Download the skill ZIP](downloads/hugos-motion-design.zip?raw=1). It uses the [Agent Skills format](https://agentskills.io/specification) and includes the [skill instructions](hugos-motion-design/SKILL.md).
