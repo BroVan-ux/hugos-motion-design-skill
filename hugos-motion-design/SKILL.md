@@ -3,7 +3,7 @@ name: hugos-motion-design
 description: Design and tune web and app motion for interaction feedback, layout changes, page transitions, and expressive moments. Choose duration, Bézier easing presets, and independent opacity timing.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Hugo’s Motion Design Skill

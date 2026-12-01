@@ -4,7 +4,7 @@ For every update, record the concrete change to the skill, installation package,
 
 每次推送前，把 Skill、安装包或文档的实际变化补到 **Unreleased**。发布新版本时，把这些条目归入对应的版本号和日期，并保留历史记录。
 
-## Unreleased · 待发布
+## 1.0.1 (2026-12-01)
 
 - **List edge bounce.** The skill now calls for a rubber-band effect when scrolling past either end of a scrollable list. Use the native effect when available, preserve normal scrolling and momentum, and skip custom bounce when reduced motion is on. [Skill guidance](hugos-motion-design/SKILL.md#rubber-band-bounce-at-list-edges)
 - **Easing curve chart.** The README includes an English chart that compares A1, A2, B1, and B2 on a common scale. Each card shows the exact Bézier parameters and one line describing where to use the curve. B1’s roughly 103% peak makes its overshoot visible. [Chart](assets/hugos-motion-curves.png)
